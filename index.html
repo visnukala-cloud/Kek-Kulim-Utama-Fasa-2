@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ms" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dapur Manis Kulim | Kek &amp; Kuih Buatan Rumah</title>
+
+  <!-- Tailwind CSS untuk susun atur responsif -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fff8f4;
+      color: #3a2018;
+    }
+
+    /* Animasi lembut untuk gambar kek di hero */
+    @keyframes floatCake {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .cake-float {
+      animation: floatCake 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#ffd4de] selection:text-[#3a2018]">
+
+  <!-- Navigasi Utama -->
+  <header class="sticky top-0 z-40 bg-[#ffd4de]/95 backdrop-blur-sm border-b border-[#f5c0cd]">
+    <nav class="max-w-3xl mx-auto px-5 py-3.5 flex items-center justify-between">
+      <a href="#utama" class="font-extrabold text-lg sm:text-xl tracking-tight text-[#3a2018]">
+        Dapur Manis Kulim
+      </a>
+      <div class="flex items-center gap-3 sm:gap-5">
+        <a href="#menu" class="hidden sm:inline-block text-sm font-semibold text-[#5c3a2e] hover:text-[#3a2018] transition">
+          Menu
+        </a>
+        <a href="#cara-tempah" class="hidden sm:inline-block text-sm font-semibold text-[#5c3a2e] hover:text-[#3a2018] transition">
+          Cara Tempah
+        </a>
+        <a href="#tempah" class="bg-[#3a2018] hover:bg-[#522e23] text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-full transition shadow-sm">
+          Tempah
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="utama">
+    <!-- Seksyen Hero (Gambar Kek Dibesarkan) -->
+    <section class="bg-[#ffd4de] rounded-b-[40px] sm:rounded-b-[52px] pt-6 pb-12 px-5 text-center shadow-[0_8px_24px_rgba(58,32,24,0.06)]">
+      <div class="max-w-xl mx-auto">
+        <!-- Ilustrasi SVG Kek Cawan Dibesarkan -->
+        <div class="flex justify-center mb-5">
+          <svg class="w-56 h-44 sm:w-72 sm:h-56 cake-float drop-shadow-sm" viewBox="0 0 160 128" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ilustrasi Kek Cawan Besar">
+            <!-- Bayang bawah -->
+            <ellipse cx="80" cy="116" rx="56" ry="8" fill="#e7a8b7" opacity="0.7"/>
+            <!-- Cawan kertas kek cawan -->
+            <path d="M42 74L52 114H108L118 74H42Z" fill="#7c4732"/>
+            <path d="M56 74L62 114M71 74L73 114M89 74L87 114M104 74L98 114" stroke="#623624" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Lapisan krim putih & strawberi -->
+            <path d="M34 72C34 60 47 54 60 54C65 42 78 36 92 40C102 43 108 50 110 56C120 57 126 63 126 72C126 78 120 81 112 81H48C40 81 34 78 34 72Z" fill="#FFFFFF"/>
+            <path d="M50 56C50 42 63 30 80 30C97 30 110 42 110 56C101 52 90 52 80 56C70 52 59 52 50 56Z" fill="#ff8fa8"/>
+            <!-- Krim puncak -->
+            <path d="M63 34C63 23 71 16 80 16C89 16 97 23 97 34H63Z" fill="#FFFFFF"/>
+            <!-- Buah ceri / strawberi kecil -->
+            <circle cx="80" cy="15" r="7.5" fill="#d92d4f"/>
+            <path d="M80 8C81 4 85 1 89 1" stroke="#249b83" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Taburan hiasan (sprinkles) -->
+            <rect x="52" y="66" width="6.5" height="2.5" rx="1.25" transform="rotate(-20 52 66)" fill="#249b83"/>
+            <rect x="97" y="64" width="6.5" height="2.5" rx="1.25" transform="rotate(25 97 64)" fill="#f4b942"/>
+            <rect x="75" y="68" width="6.5" height="2.5" rx="1.25" transform="rotate(10 75 68)" fill="#ff8fa8"/>
+          </svg>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl leading-[1.12] font-extrabold text-[#3a2018] tracking-tight mb-3.5">
+          Manisan lembut<br />dari dapur Kulim
+        </h1>
+        <p class="text-sm sm:text-base leading-relaxed text-[#5c3a2e] mb-7 max-w-md mx-auto">
+          Kek hari jadi, hantaran &amp; kuih talam segar setiap pagi untuk jiran sekitar Kulim Utama Fasa 2.
+        </p>
+
+        <!-- Butang Utama CTA -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="#tempah" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#249b83] hover:bg-[#1e836e] active:scale-[0.98] text-white font-bold text-sm sm:text-base px-8 py-3.5 rounded-2xl shadow-md transition">
+            <span>Tempah melalui WhatsApp</span>
+          </a>
+          <a href="#menu" class="w-full sm:w-auto inline-flex items-center justify-center bg-white/80 hover:bg-white text-[#3a2018] font-bold text-sm sm:text-base px-7 py-3.5 rounded-2xl border border-[#f2bac8] transition">
+            Lihat Menu
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seksyen Menu Pilihan -->
+    <section id="menu" class="max-w-3xl mx-auto px-5 pt-12 pb-6">
+      <div class="flex items-end justify-between mb-5">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#3a2018]">
+            Menu pilihan
+          </h2>
+          <p class="text-xs sm:text-sm text-[#7c5c50] mt-1">
+            Tekan butang <strong>+ Pilih</strong> untuk masukkan ke borang tempahan.
+          </p>
+        </div>
+      </div>
+
+      <div id="menu-grid" class="grid grid-cols-2 gap-3.5 sm:gap-5">
+        <!-- Kad menu dijana melalui JavaScript -->
+      </div>
+    </section>
+
+    <!-- Seksyen Cara Tempah -->
+    <section id="cara-tempah" class="max-w-3xl mx-auto px-5 pt-8 pb-6">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-[#3a2018] mb-5">
+        Cara tempah
+      </h2>
+
+      <div class="space-y-3">
+        <div class="bg-white rounded-2xl px-4 py-4 flex items-center gap-4 border border-[#f5e7e1] shadow-[0_2px_10px_rgba(58,32,24,0.03)]">
+          <span class="w-9 h-9 shrink-0 rounded-full bg-[#3a2018] text-white font-bold text-sm flex items-center justify-center">
+            1
+          </span>
+          <p class="text-sm sm:text-base font-medium text-[#3a2018]">
+            Pilih kek atau set kuih dan tarikh majlis anda
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl px-4 py-4 flex items-center gap-4 border border-[#f5e7e1] shadow-[0_2px_10px_rgba(58,32,24,0.03)]">
+          <span class="w-9 h-9 shrink-0 rounded-full bg-[#3a2018] text-white font-bold text-sm flex items-center justify-center">
+            2
+          </span>
+          <p class="text-sm sm:text-base font-medium text-[#3a2018]">
+            WhatsApp kami &amp; sahkan deposit 50% untuk kunci slot
+          </p>
+        </div>
+        <div class="bg-white rounded-2xl px-4 py-4 flex items-center gap-4 border border-[#f5e7e1] shadow-[0_2px_10px_rgba(58,32,24,0.03)]">
+          <span class="w-9 h-9 shrink-0 rounded-full bg-[#3a2018] text-white font-bold text-sm flex items-center justify-center">
+            3
+          </span>
+          <p class="text-sm sm:text-base font-medium text-[#3a2018]">
+            Ambil sendiri di Kulim Utama Fasa 2 atau penghantaran ke rumah
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seksyen Kawasan Penghantaran -->
+    <section class="max-w-3xl mx-auto px-5 pt-4 pb-6">
+      <div class="bg-[#fff0f4] border border-[#f9d1dc] rounded-3xl p-5 sm:p-6">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-[#9c4a60] mb-3">
+          Kawasan Penghantaran
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-white text-[#3a2018] text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full border border-[#f3c6d2]">Kulim Utama Fasa 2</span>
+          <span class="bg-white text-[#3a2018] text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full border border-[#f3c6d2]">Kulim Hi-Tech Park</span>
+          <span class="bg-white text-[#3a2018] text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full border border-[#f3c6d2]">Taman Keladi</span>
+          <span class="bg-white text-[#3a2018] text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full border border-[#f3c6d2]">Lunas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seksyen Borang Tempahan Pantas WhatsApp -->
+    <section id="tempah" class="max-w-3xl mx-auto px-5 pt-6 pb-16">
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-[#f5e7e1] shadow-[0_6px_24px_rgba(58,32,24,0.06)]">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-[#3a2018] mb-1">
+          Ringkasan Tempahan
+        </h2>
+        <p class="text-xs sm:text-sm text-[#7c5c50] mb-5">
+          Lengkapkan maklumat di bawah, kemudian tekan butang untuk terus hantar ke WhatsApp kami.
+        </p>
+
+        <!-- Senarai Item Dipilih -->
+        <div id="cart-list" class="mb-5 space-y-2.5">
+          <div class="text-sm text-[#7c5c50] bg-[#fff8f4] border border-dashed border-[#e7d3cb] rounded-2xl p-4 text-center">
+            Belum ada menu dipilih. Pilih menu di atas atau terus nyatakan pesanan anda di WhatsApp.
+          </div>
+        </div>
+
+        <!-- Jumlah Anggaran -->
+        <div class="flex items-center justify-between bg-[#fff8f4] rounded-2xl px-4 py-3 mb-5 border border-[#f5e7e1]">
+          <span class="text-sm font-bold text-[#3a2018]">Anggaran Jumlah</span>
+          <span id="cart-total" class="text-lg font-extrabold text-[#249b83]">RM0</span>
+        </div>
+
+        <!-- Input Maklumat Pelanggan -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-4">
+          <div>
+            <label for="customer-name" class="block text-xs font-bold text-[#3a2018] mb-1.5">Nama Anda</label>
+            <input id="customer-name" type="text" placeholder="Contoh: Puan Aina" class="w-full rounded-xl border border-[#e7d3cb] bg-[#fffaf7] px-3.5 py-2.5 text-sm text-[#3a2018] focus:outline-none focus:ring-2 focus:ring-[#249b83]" />
+          </div>
+          <div>
+            <label for="delivery-date" class="block text-xs font-bold text-[#3a2018] mb-1.5">Tarikh Diperlukan</label>
+            <input id="delivery-date" type="date" class="w-full rounded-xl border border-[#e7d3cb] bg-[#fffaf7] px-3.5 py-2.5 text-sm text-[#3a2018] focus:outline-none focus:ring-2 focus:ring-[#249b83]" />
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <label for="delivery-area" class="block text-xs font-bold text-[#3a2018] mb-1.5">Kaedah / Kawasan Penghantaran</label>
+          <select id="delivery-area" class="w-full rounded-xl border border-[#e7d3cb] bg-[#fffaf7] px-3.5 py-2.5 text-sm text-[#3a2018] focus:outline-none focus:ring-2 focus:ring-[#249b83]">
+            <option value="Ambil sendiri di Kulim Utama Fasa 2">Ambil sendiri di Kulim Utama Fasa 2</option>
+            <option value="Hantar ke Kulim Utama Fasa 2">Hantar ke Kulim Utama Fasa 2</option>
+            <option value="Hantar ke Kulim Hi-Tech Park">Hantar ke Kulim Hi-Tech Park</option>
+            <option value="Hantar ke Taman Keladi">Hantar ke Taman Keladi</option>
+            <option value="Hantar ke Lunas">Hantar ke Lunas</option>
+          </select>
+        </div>
+
+        <!-- Butang Hantar ke WhatsApp -->
+        <button id="btn-whatsapp" type="button" class="w-full bg-[#249b83] hover:bg-[#1e836e] active:scale-[0.99] text-white font-bold text-sm sm:text-base py-3.5 rounded-2xl shadow-md transition">
+          Tempah melalui WhatsApp
+        </button>
+
+        <!-- Notifikasi Mesej Dalaman (Tanpa alert) -->
+        <p id="status-msg" class="hidden mt-3 text-xs font-semibold text-center text-[#9c4a60] bg-[#fff0f4] py-2 px-3 rounded-xl"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#3a2018] text-[#f5e7e1] text-center py-6 px-4 text-xs sm:text-sm">
+    <p class="font-bold">Dapur Manis Kulim</p>
+    <p class="text-[#d9c3ba] mt-1">Tempahan awal 2 hari digalakkan &middot; Kulim Utama Fasa 2, Kedah</p>
+  </footer>
+
+  <!-- Bar Terapung Mini Apabila Ada Item Dipilih -->
+  <div id="floating-bar" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] max-w-md z-50">
+    <a href="#tempah" class="flex items-center justify-between bg-[#3a2018] text-white px-5 py-3 rounded-2xl shadow-xl border border-[#5c3a2e]">
+      <div class="text-xs sm:text-sm">
+        <span id="float-count" class="font-extrabold text-[#ffd4de]">0 item</span> dipilih
+      </div>
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-bold">
+        <span id="float-total">RM0</span>
+        <span class="bg-[#249b83] px-2.5 py-1 rounded-lg text-[11px]">Lihat</span>
+      </div>
+    </a>
+  </div>
+
+  <script>
+    // Gantikan nombor ini dengan nombor WhatsApp sebenar kedai (format 601XXXXXXXX)
+    const WHATSAPP_NUMBER = "60123456789";
+
+    const menuItems = [
+      {
+        id: "coklat-indulgence",
+        name: "Kek Coklat Indulgence",
+        size: "1 kg",
+        price: 78,
+        svg: `<svg width="64" height="44" viewBox="0 0 64 44" fill="none">
+                <rect x="8" y="16" width="48" height="22" rx="6" fill="#5e3422"/>
+                <path d="M8 22C14 26 20 26 26 22C32 18 38 18 44 22C49 25 53 25 56 22V16H8V22Z" fill="#3a2018"/>
+                <circle cx="32" cy="11" r="5" fill="#d92d4f"/>
+              </svg>`
+      },
+      {
+        id: "pandan-gula-melaka",
+        name: "Kek Pandan Gula Melaka",
+        size: "1 kg",
+        price: 72,
+        svg: `<svg width="64" height="44" viewBox="0 0 64 44" fill="none">
+                <rect x="10" y="18" width="44" height="20" rx="6" fill="#f7c46c"/>
+                <rect x="10" y="14" width="44" height="8" rx="4" fill="#fff5e1"/>
+                <circle cx="24" cy="14" r="3.5" fill="#6b3e26"/>
+                <circle cx="40" cy="14" r="3.5" fill="#6b3e26"/>
+              </svg>`
+      },
+      {
+        id: "talam-keladi",
+        name: "Talam Keladi Berlauk",
+        size: "24 biji",
+        price: 32,
+        svg: `<svg width="68" height="36" viewBox="0 0 68 36" fill="none">
+                <rect x="4" y="10" width="18" height="20" rx="4" fill="#249b83"/>
+                <rect x="4" y="6" width="18" height="7" rx="3" fill="#fff7e2"/>
+                <rect x="25" y="10" width="18" height="20" rx="4" fill="#249b83"/>
+                <rect x="25" y="6" width="18" height="7" rx="3" fill="#fff7e2"/>
+                <rect x="46" y="10" width="18" height="20" rx="4" fill="#249b83"/>
+                <rect x="46" y="6" width="18" height="7" rx="3" fill="#fff7e2"/>
+              </svg>`
+      },
+      {
+        id: "bomboloni-vanila",
+        name: "Bomboloni Krim Vanila",
+        size: "10 biji",
+        price: 25,
+        svg: `<svg width="64" height="36" viewBox="0 0 64 36" fill="none">
+                <circle cx="20" cy="18" r="10" fill="#e6a94e"/>
+                <circle cx="20" cy="18" r="3.5" fill="#fff8f4"/>
+                <circle cx="36" cy="18" r="10" fill="#e6a94e"/>
+                <circle cx="36" cy="18" r="3.5" fill="#fff8f4"/>
+                <circle cx="48" cy="18" r="8" fill="#d99438"/>
+                <circle cx="48" cy="18" r="2.8" fill="#fff8f4"/>
+              </svg>`
+      }
+    ];
+
+    const cart = {};
+
+    function renderMenu() {
+      const grid = document.getElementById("menu-grid");
+      grid.innerHTML = menuItems.map(item => `
+        <div class="bg-white rounded-2xl p-4 shadow-[0_2px_12px_rgba(58,32,24,0.04)] border border-[#f5e7e1] flex flex-col justify-between">
+          <div>
+            <div class="h-16 flex items-center justify-center mb-2">
+              ${item.svg}
+            </div>
+            <h3 class="font-bold text-sm sm:text-base leading-snug text-[#3a2018]">${item.name}</h3>
+            <p class="text-xs sm:text-sm text-[#7c5c50] mt-1">
+              ${item.size} &middot; <span class="font-extrabold text-[#249b83]">RM${item.price}</span>
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="addToCart('${item.id}')"
+            class="mt-3.5 w-full bg-[#fff0f4] hover:bg-[#ffd4de] active:scale-[0.98] text-[#3a2018] font-bold text-xs sm:text-sm py-2 rounded-xl border border-[#f3c6d2] transition"
+          >
+            + Pilih
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function addToCart(id) {
+      cart[id] = (cart[id] || 0) + 1;
+      updateCartUI();
+    }
+
+    function changeQty(id, delta) {
+      if (!cart[id]) return;
+      cart[id] += delta;
+      if (cart[id] <= 0) {
+        delete cart[id];
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const cartList = document.getElementById("cart-list");
+      const cartTotal = document.getElementById("cart-total");
+      const floatingBar = document.getElementById("floating-bar");
+      const floatCount = document.getElementById("float-count");
+      const floatTotal = document.getElementById("float-total");
+
+      const entries = Object.entries(cart);
+      let total = 0;
+      let totalItems = 0;
+
+      if (entries.length === 0) {
+        cartList.innerHTML = `
+          <div class="text-xs sm:text-sm text-[#7c5c50] bg-[#fff8f4] border border-dashed border-[#e7d3cb] rounded-2xl p-4 text-center">
+            Belum ada menu dipilih. Pilih menu di atas atau terus nyatakan pesanan anda di WhatsApp.
+          </div>
+        `;
+        cartTotal.textContent = "RM0";
+        floatingBar.classList.add("hidden");
+        return;
+      }
+
+      cartList.innerHTML = entries.map(([id, qty]) => {
+        const item = menuItems.find(m => m.id === id);
+        const subtotal = item.price * qty;
+        total += subtotal;
+        totalItems += qty;
+
+        return `
+          <div class="flex items-center justify-between bg-[#fff8f4] border border-[#f5e7e1] rounded-2xl px-3.5 py-2.5">
+            <div class="pr-2">
+              <div class="text-xs sm:text-sm font-bold text-[#3a2018]">${item.name}</div>
+              <div class="text-[11px] sm:text-xs text-[#7c5c50]">RM${item.price} &times; ${qty} = <strong class="text-[#249b83]">RM${subtotal}</strong></div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-white border border-[#e7d3cb] font-bold text-[#3a2018] hover:bg-[#ffd4de] transition">-</button>
+              <span class="w-5 text-center text-xs sm:text-sm font-bold">${qty}</span>
+              <button type="button" onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-white border border-[#e7d3cb] font-bold text-[#3a2018] hover:bg-[#ffd4de] transition">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      cartTotal.textContent = `RM${total}`;
+      floatCount.textContent = `${totalItems} item`;
+      floatTotal.textContent = `RM${total}`;
+      floatingBar.classList.remove("hidden");
+    }
+
+    document.getElementById("btn-whatsapp").addEventListener("click", () => {
+      const name = document.getElementById("customer-name").value.trim() || "Pelanggan";
+      const date = document.getElementById("delivery-date").value || "Belum ditetapkan";
+      const area = document.getElementById("delivery-area").value;
+      const statusMsg = document.getElementById("status-msg");
+
+      const entries = Object.entries(cart);
+      let orderText = "";
+      let total = 0;
+
+      if (entries.length > 0) {
+        orderText = entries.map(([id, qty]) => {
+          const item = menuItems.find(m => m.id === id);
+          const sub = item.price * qty;
+          total += sub;
+          return `- ${item.name} (${item.size}) x${qty} = RM${sub}`;
+        }).join("\n");
+      } else {
+        orderText = "- Saya ingin bertanya tentang menu dan slot tempahan.";
+      }
+
+      const message =
+        `Hai Dapur Manis Kulim! Saya ingin membuat tempahan:\n\n` +
+        `Nama: ${name}\n` +
+        `Tarikh: ${date}\n` +
+        `Kaedah/Kawasan: ${area}\n\n` +
+        `Pesanan:\n${orderText}\n` +
+        (total > 0 ? `\nAnggaran Jumlah: RM${total}` : "");
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+
+      statusMsg.textContent = "Mesej tempahan anda telah disediakan untuk dihantar melalui WhatsApp.";
+      statusMsg.classList.remove("hidden");
+    });
+
+    // Mulakan paparan menu
+    renderMenu();
+  </script>
+</body>
+</html>
